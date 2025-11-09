@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio - Terminal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="theme-dark">
+    <div class="terminal-container">
+        <div class="terminal-header">
+            <div class="terminal-buttons">
+                <span class="btn btn-close"></span>
+                <span class="btn btn-minimize"></span>
+                <span class="btn btn-maximize"></span>
+            </div>
+            <div class="terminal-title">portfolio@terminal</div>
+        </div>
+        <div class="terminal-body" id="terminal">
+            <div class="ascii-art" id="ascii-art"></div>
+            <div class="welcome-message" id="welcome"></div>
+            <div id="terminal-line" class="terminal-line">
+                <span class="prompt">user@portfolio ~ $</span>
+                <span id="input" contenteditable="true" spellcheck="false"></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal para proyectos -->
+    <div class="modal" id="project-modal">
+        <div class="modal-content">
+            <span class="modal-close" id="modal-close">&times;</span>
+            <div class="modal-body" id="modal-body">
+                <!-- Contenido del proyecto se inserta aquí -->
+            </div>
+        </div>
+    </div>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+
